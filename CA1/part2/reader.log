@@ -1,0 +1,8 @@
+2025-04-28 14:37:31,023 - INFO - Reader up on 127.0.0.1:65432
+2025-04-28 14:38:07,631 - INFO - Session successful
+2025-04-28 14:39:35,515 - INFO - Reader up on 127.0.0.1:65432
+2025-04-28 14:42:21,572 - INFO - Reader up on 127.0.0.1:65432
+2025-04-28 14:42:38,313 - INFO - Session successful
+2025-04-28 14:42:40,315 - WARNING - Authentication failed
+2025-04-28 14:43:43,003 - INFO - Reader up on 127.0.0.1:65432
+2025-04-28 14:43:55,045 - ERROR - Error: list index out of range
